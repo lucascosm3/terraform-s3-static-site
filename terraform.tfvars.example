@@ -1,0 +1,6 @@
+# Copie este arquivo para terraform.tfvars e preencha os valores
+# cp terraform.tfvars.example terraform.tfvars
+
+bucket_name = "meu-site-unico-123"   # troque por um nome único
+aws_region  = "us-east-1"
+environment = "dev"

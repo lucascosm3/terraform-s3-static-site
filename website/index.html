@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meu Site no S3</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 48px;
+      max-width: 480px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #0ea5e9;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 12px; }
+    p  { color: #94a3b8; line-height: 1.6; margin-bottom: 24px; }
+    .tag {
+      display: inline-block;
+      background: #0f172a;
+      border: 1px solid #334155;
+      color: #38bdf8;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Hospedado no S3</span>
+    <h1>Funcionou!</h1>
+    <p>Este site estático foi criado e deployado automaticamente com Terraform.</p>
+    <div>
+      <span class="tag">AWS S3</span>
+      <span class="tag">Terraform</span>
+      <span class="tag">IaC</span>
+    </div>
+  </div>
+</body>
+</html>

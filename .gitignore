@@ -1,0 +1,11 @@
+# Arquivos gerados pelo Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# Variáveis locais (podem conter secrets)
+terraform.tfvars
+
+# macOS
+.DS_Store
