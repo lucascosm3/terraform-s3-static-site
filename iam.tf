@@ -1,9 +1,9 @@
 # Policy pública de leitura
 resource "aws_s3_bucket_policy" "site" {
-  bucket = aws_s3_bucket.site.id
+  bucket = module.site_bucket.s3_bucket_id
 
   # Garante que o public access block seja aplicado antes da policy
-  depends_on = [aws_s3_bucket_public_access_block.site]
+  depends_on = [module.site_bucket]
 
   policy = jsonencode({
     Version = "2012-10-17"
@@ -13,7 +13,7 @@ resource "aws_s3_bucket_policy" "site" {
         Effect    = "Allow"
         Principal = "*"
         Action    = "s3:GetObject"
-        Resource  = "${aws_s3_bucket.site.arn}/*"
+        Resource  = "${module.site_bucket.s3_bucket_arn}/*"
       }
     ]
   })
